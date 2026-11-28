@@ -15,4 +15,5 @@ I like understanding how things work under the hood, especially algorithms, data
 
 ### Contact
 
-[LinkedIn](https://www.linkedin.com/in/arthureabarbosa) · [arthureabarbosa@gmail.com](mailto:arthureabarbosa@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/arthureabarbosa) 
+[arthureabarbosa@gmail.com](mailto:arthureabarbosa@gmail.com)
