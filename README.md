@@ -5,7 +5,7 @@ I like understanding how things work under the hood, especially algorithms, data
 
 ### Tech I use
 
-`C` · `JavaScript` · `HTML/CSS` · `Lua` · `Git`
+`C` · `Lua` · `JavaScript` · `Pyton` · `HTML/CSS` · `Git`
 
 ### What I'm working on
 
