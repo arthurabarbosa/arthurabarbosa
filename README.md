@@ -1,7 +1,7 @@
 # Hi, I'm Arthur 🌙
 
 **Computer Science** student at **UFV** (Federal University of Viçosa), Brazil.
-I like understanding how things work under the hood, especially algorithms, data structures and low-level programming in C.
+I like understanding how things work under the hood, especially algorithms, data structures and programming in general.
 
 ### Tech I use
 
