@@ -5,22 +5,16 @@ I build apps for problems I run into myself, many of them around Counter-Strike,
 
 ## Projects
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <a href="https://github.com/arthurabarbosa/tab"><img src="https://raw.githubusercontent.com/arthurabarbosa/tab/HEAD/docs/inicio.png" alt="tab home screen"></a>
-      <h3><a href="https://github.com/arthurabarbosa/tab">tab</a></h3>
-      <p><b>Rust, Slint</b></p>
-      <p>Windows app for Counter-Strike 2 players: 32 reversible system tweaks, FACEIT match analysis and crosshair preview. I made it because the similar apps I found were closed source.</p>
-    </td>
-    <td width="50%" valign="top">
-      <a href="https://github.com/arthurabarbosa/Alterna.ai"><img src="https://raw.githubusercontent.com/arthurabarbosa/Alterna.ai/HEAD/docs/screenshots/para-voce.png" alt="Alterna.ai For you screen"></a>
-      <h3><a href="https://github.com/arthurabarbosa/Alterna.ai">Alterna.ai</a></h3>
-      <p><b>JavaScript, Electron</b></p>
-      <p>YouTube client without Shorts that separates study from leisure, using a small language model that runs on your computer. Built with AI assistance.</p>
-    </td>
-  </tr>
-</table>
+<p>
+  <a href="https://github.com/arthurabarbosa/tab"><img src="https://raw.githubusercontent.com/arthurabarbosa/tab/HEAD/docs/inicio.png" width="45%" alt="tab home screen"></a>
+  <a href="https://github.com/arthurabarbosa/Alterna.ai"><img src="https://raw.githubusercontent.com/arthurabarbosa/Alterna.ai/HEAD/docs/screenshots/para-voce.png" width="51%" alt="Alterna.ai For you screen"></a>
+</p>
+
+**[tab](https://github.com/arthurabarbosa/tab)** · Rust, Slint  
+Windows app for Counter-Strike 2 players: 32 reversible system tweaks, FACEIT match analysis and crosshair preview. I made it because the similar apps I found were closed source.
+
+**[Alterna.ai](https://github.com/arthurabarbosa/Alterna.ai)** · JavaScript, Electron  
+YouTube client without Shorts that separates study from leisure, using a small language model that runs on your computer. Built with AI assistance.
 
 ### Coursework in C
 
