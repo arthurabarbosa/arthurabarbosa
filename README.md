@@ -1,7 +1,7 @@
 # Hi, I'm Arthur 🌙
 
 Computer Science student at **UFV** (Federal University of Viçosa), Brazil.
-I build apps for problems I run into myself, many of them around Counter-Strike, and I like understanding how things work under the hood.
+I build apps for problems I run into myself, and I like understanding how things work under the hood.
 
 ## Projects
 
