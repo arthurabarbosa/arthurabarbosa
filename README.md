@@ -1,21 +1,26 @@
 # Hi, I'm Arthur 🌙
 
 Computer Science student at **UFV** (Federal University of Viçosa), Brazil.
-I build apps for problems I run into myself, and I like understanding how things work under the hood.
+I build apps for problems I run into myself, many of them around Counter-Strike, and I like understanding how things work under the hood.
 
 ## Projects
 
-### [tab](https://github.com/arthurabarbosa/tab) · Rust, Slint
-
-<a href="https://github.com/arthurabarbosa/tab"><img src="https://raw.githubusercontent.com/arthurabarbosa/tab/HEAD/docs/inicio.png" width="600" alt="tab home screen"></a>
-
-Windows app for Counter-Strike 2 players: 32 reversible system tweaks, FACEIT match analysis and crosshair preview on 11 maps. I made it because the similar apps I found were closed source, and I wanted to know what was running on my PC.
-
-### [Alterna.ai](https://github.com/arthurabarbosa/Alterna.ai) · JavaScript, Electron
-
-<a href="https://github.com/arthurabarbosa/Alterna.ai"><img src="https://raw.githubusercontent.com/arthurabarbosa/Alterna.ai/HEAD/docs/screenshots/para-voce.png" width="600" alt="Alterna.ai For you screen"></a>
-
-YouTube client without Shorts that separates study from leisure. It sorts videos by meaning with a small language model that runs on your computer.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/arthurabarbosa/tab"><img src="https://raw.githubusercontent.com/arthurabarbosa/tab/HEAD/docs/inicio.png" alt="tab home screen"></a>
+      <h3><a href="https://github.com/arthurabarbosa/tab">tab</a></h3>
+      <p><b>Rust, Slint</b></p>
+      <p>Windows app for Counter-Strike 2 players: 32 reversible system tweaks, FACEIT match analysis and crosshair preview. I made it because the similar apps I found were closed source.</p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/arthurabarbosa/Alterna.ai"><img src="https://raw.githubusercontent.com/arthurabarbosa/Alterna.ai/HEAD/docs/screenshots/para-voce.png" alt="Alterna.ai For you screen"></a>
+      <h3><a href="https://github.com/arthurabarbosa/Alterna.ai">Alterna.ai</a></h3>
+      <p><b>JavaScript, Electron</b></p>
+      <p>YouTube client without Shorts that separates study from leisure, using a small language model that runs on your computer. Built with AI assistance.</p>
+    </td>
+  </tr>
+</table>
 
 ### Coursework in C
 
