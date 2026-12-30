@@ -15,7 +15,7 @@
 
 ### Currently building
 
-<p><picture><source media="(max-width: 600px)" srcset="./imgs/lineupdb-mobile.svg"><img src="./imgs/lineupdb.svg" width="100%" alt="LineupDB: a map of Counter-Strike grenade lineups. Written by hand to learn the web end to end."></picture></p>
+<p><picture><source media="(max-width: 600px)" srcset="./imgs/lineupdb-mobile.svg"><img src="./imgs/lineupdb.svg" width="100%" alt="LineupDB: an interactive map of Counter-Strike grenade throws, showing where to stand, where to aim and where they land. Python, SQLite, JavaScript. 100% coded by me."></picture></p>
 
 ### Coursework in C
 
