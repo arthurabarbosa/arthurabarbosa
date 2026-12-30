@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 220" role="img" aria-label="Arthur Barbosa, Computer Science at UFV">
-<rect width="1000" height="220" rx="14" fill="#101a2b"/>
-<mask id="m"><rect width="1000" height="220" fill="#000"/><circle cx="850" cy="110" r="58" fill="#fff"/><circle cx="876" cy="92" r="52" fill="#000"/></mask>
-<rect width="1000" height="220" fill="#f2d59b" mask="url(#m)"/>
-<g fill="#f2d59b"><circle cx="730" cy="52" r="2"/><circle cx="765" cy="160" r="2.5"/><circle cx="930" cy="48" r="2"/><circle cx="690" cy="118" r="1.5"/><circle cx="945" cy="170" r="1.5"/></g>
-<g font-family="Segoe UI, Helvetica, Arial, sans-serif"><text x="60" y="112" font-size="56" font-weight="700" fill="#fff">Arthur Barbosa</text><text x="62" y="155" font-size="24" fill="#b4c2d6">Computer Science at UFV, Brazil</text></g></svg>

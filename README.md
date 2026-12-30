@@ -1,43 +1,17 @@
-<p align="center"><img src="banner.svg" width="100%" alt="Arthur Barbosa, Computer Science at UFV"></p>
+<p><picture><source media="(max-width: 600px)" srcset="./imgs/banner-mobile.svg"><img src="./imgs/banner.svg" width="100%" alt="Arthur Barbosa. Computer Science student at UFV, Brazil. I build apps for problems I run into myself."></picture></p>
 
-<p align="center">
-  I build apps for problems I run into myself,<br>and I like understanding how things work under the hood.
+[LinkedIn](https://www.linkedin.com/in/arthureabarbosa) · [Email](mailto:arthureabarbosa@gmail.com)
+
+### Projects
+
+<p>
+  <a href="https://github.com/arthurabarbosa/tab"><img src="./imgs/tab.svg" width="414" alt="tab: tunes Windows for Counter-Strike 2, reads your FACEIT matches and previews your crosshair. Rust, Slint. Built with AI assistance. Click to view."></a>
+  <a href="https://github.com/arthurabarbosa/Alterna.ai"><img src="./imgs/alterna.svg" width="414" alt="Alterna.ai: YouTube without Shorts, split into study and leisure by a small model that runs on your PC. JavaScript, Electron. Built with AI assistance. Click to view."></a>
 </p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/arthureabarbosa">LinkedIn</a> · <a href="mailto:arthureabarbosa@gmail.com">Email</a>
-</p>
+### Currently building
 
-## Projects
-
-<a href="https://github.com/arthurabarbosa/tab"><img src="https://raw.githubusercontent.com/arthurabarbosa/tab/HEAD/docs/inicio.png" width="400" align="left" alt="tab home screen"></a>
-
-### [tab](https://github.com/arthurabarbosa/tab)
-
-**Windows app for Counter-Strike 2 players.**
-
-32 reversible system tweaks, FACEIT match analysis and crosshair preview. I made it because the similar apps I found were closed source.
-
-`Rust` `Slint`
-
-<br clear="both"><br>
-
-<a href="https://github.com/arthurabarbosa/Alterna.ai"><img src="https://raw.githubusercontent.com/arthurabarbosa/Alterna.ai/HEAD/docs/screenshots/para-voce.png" width="400" align="left" alt="Alterna.ai For you screen"></a>
-
-### [Alterna.ai](https://github.com/arthurabarbosa/Alterna.ai)
-
-**YouTube without Shorts, split into study and leisure.**
-
-Sorts videos by meaning with a small language model that runs on your computer. Built with AI assistance.
-
-`JavaScript` `Electron`
-
-<br clear="both"><br>
-
-## Currently building
-
-**LineupDB** · Python, SQLite, REST API, JavaScript  
-An interactive map for Counter-Strike grenade lineups. I'm writing the code myself to learn how a web app works end to end, from the database to the browser.
+<p><picture><source media="(max-width: 600px)" srcset="./imgs/lineupdb-mobile.svg"><img src="./imgs/lineupdb.svg" width="100%" alt="LineupDB: a map of Counter-Strike grenade lineups. Written by hand to learn the web end to end."></picture></p>
 
 ### Coursework in C
 
@@ -45,7 +19,7 @@ An interactive map for Counter-Strike grenade lineups. I'm writing the code myse
 - [Knapsack problem](https://github.com/arthurabarbosa/Knapsack-Problem): exhaustive search with recursion
 - [More from UFV](https://github.com/arthurabarbosa/UFV)
 
-## Tech
+### Tech
 
 **Projects:** Rust · JavaScript · Electron · HTML/CSS · Git  
 **Learning now:** Python (backend) · SQLite · REST APIs  
