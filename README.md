@@ -1,6 +1,10 @@
 <p><picture><source media="(max-width: 600px)" srcset="./imgs/banner-mobile.svg"><img src="./imgs/banner.svg" width="100%" alt="Arthur Barbosa. Computer Science student at UFV, Brazil. I build apps for problems I run into myself."></picture></p>
 
-[LinkedIn](https://www.linkedin.com/in/arthureabarbosa) · [Email](mailto:arthureabarbosa@gmail.com)
+<p align="center">
+  <a href="https://www.linkedin.com/in/arthureabarbosa"><img src="./imgs/botao-linkedin.svg" height="44" alt="LinkedIn"></a>
+  <a href="https://www.instagram.com/arthureabarbosa/"><img src="./imgs/botao-instagram.svg" height="44" alt="Instagram"></a>
+  <a href="mailto:arthureabarbosa@gmail.com"><img src="./imgs/botao-email.svg" height="44" alt="Email"></a>
+</p>
 
 ### Projects
 
